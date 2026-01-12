@@ -1,5 +1,5 @@
 # Mindstone
-Demo video: youtube.com
+Demo video: [youtube.com](https://youtu.be/V0QnP5uozhc)
 ## Requirements
 Node 5.x.x or greater
 Npm 24.x.x or greater
