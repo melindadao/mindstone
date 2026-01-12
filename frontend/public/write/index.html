@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Today</title>
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Fira+Sans"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="/vendor/bootstrap/css/bootstrap.css"
+    />
+    <script src="/vendor/bootstrap/js/bootstrap.bundle.js"></script>
+    <link rel="stylesheet" type="text/css" href="/css/main.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Today is <span id="date"></span></h1>
+
+      <h2>How do you feel today?</h2>
+      <p>Summarize your day and how you felt in a few, quick notes. Feel free to include anything else on your mind.</p>
+      <p>When you're done, click 'Suggest' for a customized journalling prompt to help you grow.</p>
+      <textarea class="form-control" rows="2" id="quick-input"></textarea>
+      <h2>Prompt</h2>
+
+      <div class="input-group mb-3">
+        <input
+          type="text"
+          class="form-control"
+          id="prompt-input"
+          placeholder="Growth Prompt"
+          aria-label="Growth Prompt"
+        />
+        <button
+          class="btn btn-outline-primary"
+          type="button"
+          id="suggest-button"
+        >
+          Suggest
+        </button>
+      </div>
+
+      <h2>Response</h2>
+      <textarea class="form-control" rows="5" id="response-input"></textarea>
+      <br />
+      <button type="button" id="save-button" class="btn btn-primary ms-1">Save</button>
+      <br />
+      <br />
+      <a href="/goals">Go back to My Mindstone without saving.</a>
+
+    </div>
+
+    <script src="../js/write.js"></script>
+  </body>
+</html>
