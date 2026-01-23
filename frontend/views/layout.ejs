@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+<head>...</head>
+<body>
+  <script>window.APP_CONFIG = <%= JSON.stringify({ promptToken }) %>;</script>
+
+  <!-- page content goes here -->
+  <%- body %>
+  <script type="module" src="/static/main.js"></script>
+</body>
+</html>

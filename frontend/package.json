@@ -1,0 +1,16 @@
+{
+  "name": "panw-2026-frontend",
+  "version": "1.0.0",
+  "description": "PANW Case Study",
+  "license": "ISC",
+  "author": "Melinda Dao",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
