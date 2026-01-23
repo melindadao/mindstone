@@ -1,5 +1,6 @@
 import os
 import asyncio
+import requests
 from concurrent.futures import ThreadPoolExecutor
 from typing import List, Tuple, Any
 
@@ -30,7 +31,7 @@ app.add_middleware(
 HF_MODEL_NAME = os.getenv("HF_MODEL_NAME", "j-hartmann/emotion-english-distilroberta-base")
 LLM_MODEL_PATH = os.getenv(
     "LLM_MODEL_PATH",
-    "/home/todayfirasans/Documents/panw-2026/models/tinyllama-1.1b-chat-v1.0.Q5_K_M.gguf",
+    "models/tinyllama-1.1b-chat-v1.0.Q5_K_M.gguf",
 )
 MAX_TEXT_LEN = int(os.getenv("MAX_TEXT_LEN", 200_000))
 MAX_WORKERS = int(os.getenv("MAX_WORKERS", 4))

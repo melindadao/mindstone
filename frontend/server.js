@@ -8,9 +8,12 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
-// Try grabbing the PORT and HOST variables from the environment, or use localhost:8000 as a default.
+// Try grabbing the PORT and HOST variables from the environment, or use localhost:3000 as a default.
 const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 3000;
 const HOST = process.env.HOST ?? "localhost";
+
+// Get the default mode
+const MODE = process.env.MODE ? "cloud";
 
 const app = express();
 

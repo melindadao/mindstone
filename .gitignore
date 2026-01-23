@@ -1,8 +1,9 @@
 .idea
 
 # Avoid pushing API keys and secrets!
-backend/.env
-frontend/.env
+*.env
 
 # Don't push large model files
-backend/*.gguf
+*.gguf
+
+myenv/
