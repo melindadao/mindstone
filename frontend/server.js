@@ -15,6 +15,8 @@ const HOST = process.env.HOST ?? "localhost";
 // Get the default mode
 const MODE = process.env.MODE ? "cloud";
 
+localStorage.setItem("mode", MODE);
+
 const app = express();
 
 app.use(

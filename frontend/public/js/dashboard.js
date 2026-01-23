@@ -75,7 +75,7 @@ async function updateDaysCount() {
 
 document.getElementById("insights-button").addEventListener("click", function () {
 
-    const insightsText = "As your therapist, I notice how thoughtful and curious you are, especially in the way you reflect on your learning rather than shutting down when things feel hard. I see that meditation and walking are already helping you regulate stress, even when work and finals feel overwhelming. I also notice how tightly you tie your sense of worth to performance and feedback, which adds extra pressure. I’d encourage you to treat confusion and slow progress—especially in machine learning—as normal and expected, not personal failures. Overall, I see a resilient person who would benefit from offering themselves the same patience and kindness they bring to their growth.";
+    const insightsText = "I notice how thoughtful and curious you are, especially in the way you reflect on your learning rather than shutting down when things feel hard. I see that meditation and walking are already helping you regulate stress, even when work and finals feel overwhelming. I also notice how tightly you tie your sense of worth to performance and feedback, which adds extra pressure. I’d encourage you to treat confusion and slow progress—especially in machine learning—as normal and expected, not personal failures. Overall, I see a resilient person who would benefit from offering themselves the same patience and kindness they bring to their growth.";
 
     document.getElementById("insights").textContent = insightsText;
 
